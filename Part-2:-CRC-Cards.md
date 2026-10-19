@@ -42,4 +42,18 @@
 |Keeps the campsite location||
 |Keeps the campsite available dates||
 |Keeps the campsite maximum occupancy||
+|Keeps the campsite rating|PineconeDB|
+|Keeps the campsite reservation list||
+
+# Lottery
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the list of campsites in this lottery|Campsites|
+|Keeps the waitlist of entrants||
+|Keeps the lottery active time period||
+|Keeps the lottery active registration period||
+|Keeps the lottery active booking period||
+|Keeps the number of winners|Owner|
+|Keeps the optional waitlist capacity assigned by Owner|Owner|
+
 
