@@ -28,14 +28,16 @@
 |Keeps the past reservation list||
 |Keeps the notifications sent list||
 
-# Admin
+## Admin
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Is a subclass of User|User|
 |Keeps a fake owner profile|Owner|
 |Keeps a fake entrant profile|Entrant|
 
-# Campsite
+# Campsites
+
+## Campsite
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Keeps the campsite ID||
@@ -45,7 +47,7 @@
 |Keeps the campsite rating|PineconeDB|
 |Keeps the campsite reservation list||
 
-# Lottery
+## Lottery
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Keeps the list of campsites in this lottery|Campsites|
