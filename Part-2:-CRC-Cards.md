@@ -1,13 +1,16 @@
-# User
+# Users
+
+## User
 |**Responsibilities**|**Collaborators**|
 |---|---|
+|Keeps the user ID||
 |Keeps the name of user||
 |Keeps the email of user||
 |Keeps the phone number of user||
 |Keeps the login details of user||
 |Keeps the user settings of user||
 
-# Entrant
+## Entrant
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Is a subclass of User|User|
@@ -15,7 +18,7 @@
 |Keeps the past reservation list| |
 |Keeps boolean for notification opt out setting||
 
-# Owner
+## Owner
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Is a subclass of User|User|
@@ -32,4 +35,11 @@
 |Keeps a fake owner profile|Owner|
 |Keeps a fake entrant profile|Entrant|
 
+# Campsite
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the campsite ID||
+|Keeps the campsite location||
+|Keeps the campsite available dates||
+|Keeps the campsite maximum occupancy||
 
