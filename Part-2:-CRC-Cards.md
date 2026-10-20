@@ -13,6 +13,7 @@
 ## UserDB
 |**Responsibilities**|**Collaborators**|
 |---|---|
+|Keeps the local list of User objects in the app|
 |Stores User object in the Firebase database||
 |Deletes User object in the Firebase database||
 |Updates User object in the Firebase database||
@@ -63,6 +64,7 @@
 ## CampsiteDB
 |**Responsibilities**|**Collaborators**|
 |---|---|
+|Keeps the local list of Campsite objects in the app|
 |Stores Campsite object in the Firebase database||
 |Deletes Campsite object in the Firebase database||
 |Updates Campsite object in the Firebase database||
@@ -86,12 +88,13 @@
 ## LotteryDB
 |**Responsibilities**|**Collaborators**|
 |---|---|
+|Keeps the local list of Lottery objects in the app||
 |Stores Lottery object in the Firebase database||
 |Deletes Lottery object in the Firebase database||
 |Updates Lottery object in the Firebase database||
 |Reads Lottery object details in the Firebase database||
 
-## Lottery_Winner
+## LotteryWinner
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Keeps the entrant which won the lottery|Lottery|
@@ -105,6 +108,15 @@
 |Keeps the owner of the reserved campsite|Owner|
 |Keeps the reserved campsite|Campsite|
 
+## ReservationDB
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the local list of Reservation objects in the app|
+|Stores Reservation object in the Firebase database||
+|Deletes Reservation object in the Firebase database||
+|Updates Reservation object in the Firebase database||
+|Reads Reservation object details in the Firebase database||
+
 ## Notification
 |**Responsibilities**|**Collaborators**|
 |---|---|
@@ -112,4 +124,20 @@
 |Keeps the entrant notification was sent to||
 |Keeps the owner which sent the notification||
 
+## NotificationDB
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the local list of Notification objects in the app||
+|Stores Notification object in the Firebase database||
+|Reads Reservation object details in the Firebase database||
+
+## NotificationHandler
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Sends Notification on lottery win||
+|Sends Notification on lottery loss||
+|Sends Notification on reservation confirmation||
+|Sends Notification of reservation information upon confirmation||
+|Sends Notification on reservation cancellation||
+|Sends Notification on entrant joining waitlist||
 
