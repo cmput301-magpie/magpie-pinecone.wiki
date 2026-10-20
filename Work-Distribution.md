@@ -16,6 +16,11 @@
 
 ### David Xia
 
+* Converted 10 user stories to issues in Project Backlog
+* Created around half of the UI mockup screens
+* Helped plan the UI mockup
+* Added a few storyboard sequences
+
 ### Rakshit Singh
 
 ### Jotsaroop Singh
