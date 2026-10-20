@@ -3,9 +3,8 @@
 ### Jeffrey Chen
 
 * Converted 10 user stories to issues in Project Backlog 
-* Contributed to Project Backlog
-* Contributed to UI Mockups
-* Contributed to UI Storyboard
+* Contributed to around half of UI Mockups
+* Created admin and owner Storyboard sequences
 
 ### Albert Zhang
 
