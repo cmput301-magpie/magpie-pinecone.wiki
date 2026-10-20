@@ -25,22 +25,6 @@
 |Keeps the Entrant which the profile belongs to|Entrant|
 |Keeps the profile Image|Image|
 
-## EntrantHandler
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Join a Lottery waitlist|Lottery|
-|Leave a Lottery waitlist|Lottery|
-|View policy and guidelines||
-|Give campsite rating|Campsite|
-|Update Profile|UserDB|
-|Delete Profile|UserDB|
-|Cancel a Reservation|Reservation|
-|Search Campsites|CampsiteDB|
-|Filter Campsites|CampsiteDB|
-|Upload Profile Image|Profile|
-||Image|
-|Scan QR code|QRCode|
-
 ## Owner
 |**Responsibilities**|**Collaborators**|
 |---|---|
@@ -52,42 +36,12 @@
 |Keeps the cancelled reservation list|Reservation|
 |Keeps the notifications sent list|Notification|
 
-## OwnerHandler
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Register Campsite|Campsite|
-||CampsiteDB|
-|Update Campsite details|Campsite|
-|Create a Lottery|Lottery|
-||LotteryDB|
-|Update a Lottery|Lottery|
-|Reject a Reservation|Reservation|
-|Send a notification|NotificationHandler|
-|Send a message|MessageDB|
-||Message|
-||Notification|
-
 ## Admin
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Is a subclass of User|User|
 |Keeps a fake owner profile|Owner|
 |Keeps a fake entrant profile|Entrant|
-
-## AdminHandler
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Remove registered Campsites|CampsiteDB|
-|Remove Profiles|UserDB|
-|Remove Images|ImageDB|
-|Browse Campsites|CampsiteDB|
-|Browse Profiles|UserDB|
-|Browse uploaded Images|ImageDB|
-|Remove Owner|UserDB|
-|View all Notifications|NotificationDB|
-|Switch to Owner view|Admin|
-|Switch to Entrant view|Entrant|
-|View all Messages|MessageLog|
 
 # Campsites
 
@@ -111,15 +65,6 @@
 |Keeps the campsite map location||
 |Keeps the campsite tags||
 
-## DisplayCampsite
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Keeps the Campsite object to display|Campsite|
-|Display Campsite details|Campsite|
-|Display Campsite summary|Campsite|
-|Display Campsite currently booked dates|Campsite|
-|Display Campsite available dates|Campsite|
-
 ## Lottery
 |**Responsibilities**|**Collaborators**|
 |---|---|
@@ -141,14 +86,6 @@
 |Keeps the status of whether this winner has accepted, declined, or is deciding||
 |Keeps the Campsite object of the chosen campsite|Campsite|
 
-## LotteryWinnerHandler
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Choose to accept or decline a Lottery|LotteryWinner|
-|Choose Campsite to reserve|Lottery|
-|Choose Campsite reserve date|Campsite|
-||Reservation|
-
 ## Reservation
 |**Responsibilities**|**Collaborators**|
 |---|---|
@@ -169,17 +106,6 @@
 |Keeps the notification message||
 |Keeps the entrant notification was sent to|Entrant|
 |Keeps the owner which sent the notification|Owner|
-
-## NotificationHandler
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Sends Notification on lottery win|Notification|
-|Sends Notification on lottery loss|Notification|
-|Sends Notification on reservation confirmation|Notification|
-|Sends Notification of reservation information upon confirmation|Notification|
-|Sends Notification on reservation cancellation|Notification|
-|Sends Notification on entrant joining waitlist|Notification|
-|Sends Notification made by Owner|Notification|
 
 ## QRCode
 |**Responsibilities**|**Collaborators**|
@@ -210,6 +136,80 @@
 |Keeps the image to be displayed||
 
 # Handlers
+
+## EntrantHandler
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Join a Lottery waitlist|Lottery|
+|Leave a Lottery waitlist|Lottery|
+|View policy and guidelines||
+|Give campsite rating|Campsite|
+|Update Profile|UserDB|
+|Delete Profile|UserDB|
+|Cancel a Reservation|Reservation|
+|Search Campsites|CampsiteDB|
+|Filter Campsites|CampsiteDB|
+|Upload Profile Image|Profile|
+||Image|
+|Scan QR code|QRCode|
+
+## OwnerHandler
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Register Campsite|Campsite|
+||CampsiteDB|
+|Update Campsite details|Campsite|
+|Create a Lottery|Lottery|
+||LotteryDB|
+|Update a Lottery|Lottery|
+|Reject a Reservation|Reservation|
+|Send a notification|NotificationHandler|
+|Send a message|MessageDB|
+||Message|
+||Notification|
+
+## AdminHandler
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Remove registered Campsites|CampsiteDB|
+|Remove Profiles|UserDB|
+|Remove Images|ImageDB|
+|Browse Campsites|CampsiteDB|
+|Browse Profiles|UserDB|
+|Browse uploaded Images|ImageDB|
+|Remove Owner|UserDB|
+|View all Notifications|NotificationDB|
+|Switch to Owner view|Admin|
+|Switch to Entrant view|Entrant|
+|View all Messages|MessageLog|
+
+## DisplayCampsite
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the Campsite object to display|Campsite|
+|Display Campsite details|Campsite|
+|Display Campsite summary|Campsite|
+|Display Campsite currently booked dates|Campsite|
+|Display Campsite available dates|Campsite|
+
+## LotteryWinnerHandler
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Choose to accept or decline a Lottery|LotteryWinner|
+|Choose Campsite to reserve|Lottery|
+|Choose Campsite reserve date|Campsite|
+||Reservation|
+
+## NotificationHandler
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Sends Notification on lottery win|Notification|
+|Sends Notification on lottery loss|Notification|
+|Sends Notification on reservation confirmation|Notification|
+|Sends Notification of reservation information upon confirmation|Notification|
+|Sends Notification on reservation cancellation|Notification|
+|Sends Notification on entrant joining waitlist|Notification|
+|Sends Notification made by Owner|Notification|
 
 # Database
 
