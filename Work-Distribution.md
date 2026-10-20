@@ -23,12 +23,16 @@
 
 ### Rakshit Singh
 * Converted 10 user stories to issues in Project Backlog 
-* Added acceptance criteria in 15/60 issues to project backlog 
-* helped with UI mockup (adding summary,correcting,addding user stories) 
-* checked CRC cards before submission
-* checked admin story board sequence
+* Added acceptance criteria in 15/60 issues to Project Backlog 
+* Helped with UI mockup (adding summary, correcting, adding user stories) 
+* Checked CRC Cards before submission
+* Checked admin story board sequence
 
 ### Jotsaroop Singh
+* Converted 10 user stories to issues in Project Backlog
+* Added acceptance criteria in 15/60 issues to project backlog
+* Refined format (bullet points, labels ie. halfway milestone, risk, etc.) for all issues in the Project Backlog
+* Contributed to writing CRC Cards in the wiki
 
 ### Raphael Ho
 * Converted 10 user stories to issues in Project Backlog
