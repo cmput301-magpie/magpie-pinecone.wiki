@@ -7,8 +7,8 @@
 |Keeps the name of user||
 |Keeps the email of user||
 |Keeps the phone number of user||
-|Keeps the login details of user||
 |Keeps the user settings of user||
+|Keeps the device identification of user||
 
 ## Entrant
 |**Responsibilities**|**Collaborators**|
@@ -34,8 +34,6 @@
 |Is a subclass of User|User|
 |Keeps a fake owner profile|Owner|
 |Keeps a fake entrant profile|Entrant|
-
-## 
 
 # Campsites
 
@@ -73,6 +71,13 @@
 |Keeps the lottery active booking period||
 |Keeps the number of winners|Owner|
 |Keeps the optional waitlist capacity assigned by Owner|Owner|
+
+## Lottery_Winner
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the entrant which won the lottery|Lottery|
+|Keeps the lottery that this entrant won|Lottery|
+|Keeps the status of whether this winner has accepted, declined, or is deciding||
 
 ## Reservation
 |**Responsibilities**|**Collaborators**|
