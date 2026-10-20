@@ -47,14 +47,14 @@
 |Keeps the campsite location||
 |Keeps the campsite maximum occupancy||
 |Keeps the campsite price||
-|Keeps the campsite rating|Campsite_DB_List|
+|Keeps the campsite rating|CampsiteDB|
 |Keeps the optional campsite promotional image||
 |Keeps the campsite rules and cancellation policy||
 |Keeps the campsite available dates||
 |Keeps the campsite owner||
 |Keeps the campsite entrant reservation list||
 
-## Campsite_DB_List
+## CampsiteDB
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Stores Campsite object in the Firebase database||
