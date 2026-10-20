@@ -10,6 +10,14 @@
 |Keeps the user settings of user||
 |Keeps the device identification of user||
 
+## UserDB
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Stores User object in the Firebase database||
+|Deletes User object in the Firebase database||
+|Updates User object in the Firebase database||
+|Reads User object details in the Firebase database||
+
 ## Entrant
 |**Responsibilities**|**Collaborators**|
 |---|---|
@@ -57,9 +65,10 @@
 |---|---|
 |Stores Campsite object in the Firebase database||
 |Deletes Campsite object in the Firebase database||
-|Update Campsite object in the Firebase database||
-|Stores entrant in a list of entrants in the Firebase database||
-|Deletes entrant from list of entrants in the Firebase database||
+|Updates Campsite object in the Firebase database||
+|Reads Campsite object in the Firebase database||
+|Stores Entrant object in the list of Entrants in the Firebase database||
+|Deletes Entrant object from the list of Entrants in the Firebase database||
 
 ## Lottery
 |**Responsibilities**|**Collaborators**|
