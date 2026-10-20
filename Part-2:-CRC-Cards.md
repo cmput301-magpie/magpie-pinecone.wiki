@@ -9,6 +9,7 @@
 |Keeps the phone number of user||
 |Keeps the user settings of user||
 |Keeps the device identification of user||
+|Keeps the account type of user (Entrant, Owner, Admin)||
 
 ## Entrant
 |**Responsibilities**|**Collaborators**|
