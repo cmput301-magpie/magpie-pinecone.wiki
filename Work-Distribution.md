@@ -26,3 +26,7 @@
 ### Jotsaroop Singh
 
 ### Raphael Ho
+* Converted 10 user stories to issues in Project Backlog
+* Contributed to UI mockup screens
+* Created most of the CRC Cards
+* Created Wiki
