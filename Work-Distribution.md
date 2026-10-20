@@ -4,7 +4,7 @@
 
 * Converted 10 user stories to issues in Project Backlog 
 * Contributed to around half of UI Mockups
-* Created admin and owner Storyboard sequences
+* Contributed to most of admin and owner Storyboard sequences, as well as labelling sequences with corresponding User Stories
 
 ### Albert Zhang
 
