@@ -22,6 +22,11 @@
 * Added a few storyboard sequences
 
 ### Rakshit Singh
+* Converted 10 user stories to issues in Project Backlog 
+* Added acceptance criteria in 15/60 issues to project backlog 
+* helped with UI mockup (adding summary,correcting,addding user stories) 
+* checked CRC cards before submission
+* checked admin story board sequence
 
 ### Jotsaroop Singh
 
