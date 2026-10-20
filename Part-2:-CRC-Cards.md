@@ -204,6 +204,7 @@
 ## NotificationHandler
 |**Responsibilities**|**Collaborators**|
 |---|---|
+|Checks Entrant opt out before sending Notification|Entrant|
 |Sends Notification on lottery win|Notification|
 |Sends Notification on lottery loss|Notification|
 |Sends Notification on reservation confirmation|Notification|
