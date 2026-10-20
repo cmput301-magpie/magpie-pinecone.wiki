@@ -10,15 +10,6 @@
 |Keeps the user settings of user||
 |Keeps the device identification of user||
 
-## UserDB
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Keeps the local list of User objects in the app|User|
-|Stores User object in the Firebase database|User|
-|Deletes User object in the Firebase database||
-|Updates User object in the Firebase database||
-|Reads User object details in the Firebase database||
-
 ## Entrant
 |**Responsibilities**|**Collaborators**|
 |---|---|
@@ -120,15 +111,6 @@
 |Keeps the campsite map location||
 |Keeps the campsite tags||
 
-## CampsiteDB
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Keeps the local list of Campsite objects in the app|Campsite|
-|Stores Campsite object in the Firebase database||
-|Deletes Campsite object in the Firebase database||
-|Updates Campsite object in the Firebase database||
-|Reads Campsite object in the Firebase database||
-
 ## DisplayCampsite
 |**Responsibilities**|**Collaborators**|
 |---|---|
@@ -137,7 +119,6 @@
 |Display Campsite summary|Campsite|
 |Display Campsite currently booked dates|Campsite|
 |Display Campsite available dates|Campsite|
-
 
 ## Lottery
 |**Responsibilities**|**Collaborators**|
@@ -151,17 +132,6 @@
 |Keeps the list of lottery winners|LotteryWinner|
 |Tracks the calendar date to choose lottery winners upon registration period expiry|LotteryWinner|
 |Keeps the optional waitlist capacity assigned by Owner|Owner|
-
-## LotteryDB
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Keeps the local list of Lottery objects in the app|Lottery|
-|Stores Lottery object in the Firebase database|Lottery|
-|Deletes Lottery object in the Firebase database||
-|Updates Lottery object in the Firebase database||
-|Reads Lottery object details in the Firebase database||
-|Stores Entrant object in the list of waitlist Entrants in the Firebase database|Entrant|
-|Deletes Entrant object from the list of waitlist Entrants in the Firebase database||
 
 ## LotteryWinner
 |**Responsibilities**|**Collaborators**|
@@ -179,7 +149,6 @@
 |Choose Campsite reserve date|Campsite|
 ||Reservation|
 
-
 ## Reservation
 |**Responsibilities**|**Collaborators**|
 |---|---|
@@ -194,29 +163,12 @@
 |Update campsite available dates|Campsite|
 |Update campsite booked dates|Campsite|
 
-## ReservationDB
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Keeps the local list of Reservation objects in the app|Reservation|
-|Stores Reservation object in the Firebase database|Reservation|
-|Deletes Reservation object in the Firebase database||
-|Updates Reservation object in the Firebase database||
-|Reads Reservation object details in the Firebase database||
-
 ## Notification
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Keeps the notification message||
 |Keeps the entrant notification was sent to|Entrant|
 |Keeps the owner which sent the notification|Owner|
-
-## NotificationDB
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Keeps the local list of Notification objects in the app|Notification|
-|Stores Notification object in the Firebase database|Notification|
-|Reads Notification object details in the Firebase database||
-|Display all Notification objects for Admin||
 
 ## NotificationHandler
 |**Responsibilities**|**Collaborators**|
@@ -246,15 +198,6 @@
 |Keeps the reservation associated with the message|Reservation|
 |Keeps the date and time the message was sent||
 
-## MessageDB
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Keeps the local list of Message objects in the app|Message|
-|Stores Message object in the Firebase database|Message|
-|Deletes Message object in the Firebase database||
-|Updates Message object in the Firebase database||
-|Reads Message object details in the Firebase database||
-
 ## MessageLog
 |**Responsibilities**|**Collaborators**|
 |---|---|
@@ -266,6 +209,65 @@
 |---|---|
 |Keeps the image to be displayed||
 
+# Handlers
+
+# Database
+
+## UserDB
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the local list of User objects in the app|User|
+|Stores User object in the Firebase database|User|
+|Deletes User object in the Firebase database||
+|Updates User object in the Firebase database||
+|Reads User object details in the Firebase database||
+
+## CampsiteDB
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the local list of Campsite objects in the app|Campsite|
+|Stores Campsite object in the Firebase database||
+|Deletes Campsite object in the Firebase database||
+|Updates Campsite object in the Firebase database||
+|Reads Campsite object in the Firebase database||
+
+## LotteryDB
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the local list of Lottery objects in the app|Lottery|
+|Stores Lottery object in the Firebase database|Lottery|
+|Deletes Lottery object in the Firebase database||
+|Updates Lottery object in the Firebase database||
+|Reads Lottery object details in the Firebase database||
+|Stores Entrant object in the list of waitlist Entrants in the Firebase database|Entrant|
+|Deletes Entrant object from the list of waitlist Entrants in the Firebase database||
+
+## ReservationDB
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the local list of Reservation objects in the app|Reservation|
+|Stores Reservation object in the Firebase database|Reservation|
+|Deletes Reservation object in the Firebase database||
+|Updates Reservation object in the Firebase database||
+|Reads Reservation object details in the Firebase database||
+
+## NotificationDB
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the local list of Notification objects in the app|Notification|
+|Stores Notification object in the Firebase database|Notification|
+|Reads Notification object details in the Firebase database||
+|Display all Notification objects for Admin||
+
+## MessageDB
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the local list of Message objects in the app|Message|
+|Stores Message object in the Firebase database|Message|
+|Deletes Message object in the Firebase database||
+|Updates Message object in the Firebase database||
+|Reads Message object details in the Firebase database||
+
 ## ImageDB
 |**Responsibilities**|**Collaborators**|
 |---|---|
@@ -273,7 +275,3 @@
 |Deletes Image object in the Firebase database||
 |Updates Image object in the Firebase database||
 |Reads Image object details in the Firebase database||
-
-# Handlers
-
-# Database 
