@@ -1,3 +1,5 @@
+
+
 # UI Mockup
 
 <img width="7934" alt="CMPUT301 ProjectUI Mockup" src="https://github.com/user-attachments/assets/5c5d607e-20f9-42ec-8c2f-bd20a0c6c68e" />
