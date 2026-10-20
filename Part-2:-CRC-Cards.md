@@ -35,17 +35,33 @@
 |Keeps a fake owner profile|Owner|
 |Keeps a fake entrant profile|Entrant|
 
+## 
+
 # Campsites
 
 ## Campsite
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Keeps the campsite ID||
+|Keeps the campsite name||
 |Keeps the campsite location||
-|Keeps the campsite available dates||
 |Keeps the campsite maximum occupancy||
-|Keeps the campsite rating|PineconeDB|
-|Keeps the campsite reservation list||
+|Keeps the campsite price||
+|Keeps the campsite rating|Campsite_DB_List|
+|Keeps the optional campsite promotional image||
+|Keeps the campsite rules and cancellation policy||
+|Keeps the campsite available dates||
+|Keeps the campsite owner||
+|Keeps the campsite entrant reservation list||
+
+## Campsite_DB_List
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Stores Campsite object in the Firebase database||
+|Deletes Campsite object in the Firebase database||
+|Update Campsite object in the Firebase database||
+|Stores entrant in a list of entrants in the Firebase database||
+|Deletes entrant from list of entrants in the Firebase database||
 
 ## Lottery
 |**Responsibilities**|**Collaborators**|
@@ -57,5 +73,19 @@
 |Keeps the lottery active booking period||
 |Keeps the number of winners|Owner|
 |Keeps the optional waitlist capacity assigned by Owner|Owner|
+
+## Reservation
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the entrant which reserved the campsite|Entrant|
+|Keeps the owner of the reserved campsite|Owner|
+|Keeps the reserved campsite|Campsite|
+
+## Notification
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Keeps the notification message||
+|Keeps the entrant notification was sent to||
+|Keeps the owner which sent the notification||
 
 
