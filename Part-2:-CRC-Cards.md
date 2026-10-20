@@ -76,10 +76,20 @@
 |Keeps the list of campsites in this lottery|Campsites|
 |Keeps the waitlist of entrants||
 |Keeps the lottery active time period||
-|Keeps the lottery active registration period||
-|Keeps the lottery active booking period||
+|Keeps the lottery registration period||
+|Keeps the lottery booking period||
 |Keeps the number of winners|Owner|
+|Keeps the list of lottery winners|
+|Tracks the calendar date to select lottery winners upon registration period expiry|
 |Keeps the optional waitlist capacity assigned by Owner|Owner|
+
+## LotteryDB
+|**Responsibilities**|**Collaborators**|
+|---|---|
+|Stores Lottery object in the Firebase database||
+|Deletes Lottery object in the Firebase database||
+|Updates Lottery object in the Firebase database||
+|Reads Lottery object details in the Firebase database||
 
 ## Lottery_Winner
 |**Responsibilities**|**Collaborators**|
