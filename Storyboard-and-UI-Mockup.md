@@ -7,4 +7,4 @@
 
 # Storyboard
 
-<img width="6313" alt="CMPUT301 ProjectStoryboard" src="https://github.com/user-attachments/assets/17060731-842c-400b-bce3-f98f18075a18" />
+<img width="6313" alt="CMPUT301 ProjectStoryboard" src="https://github.com/user-attachments/assets/36a8dd49-8b7f-4a1e-b0fe-4d40477f78e6" />
