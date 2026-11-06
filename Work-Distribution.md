@@ -71,9 +71,10 @@
 
 ### Jotsaroop Singh
 
-*
-*
-*
+* Helped create the initial UML draft, creating classes (with methods and parameters), linking them, adding multiplicities, etc.
+* Implemented Campsite functions, including searching, filtering, and additional functionality
+* Expanded UserDB functions, for entrants and owners
+* Created the testing file structure
 
 ### Raphael Ho
 
