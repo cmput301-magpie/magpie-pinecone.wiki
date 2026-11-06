@@ -49,9 +49,10 @@
 
 ### Albert Zhang
 
-*
-*
-*
+* Helped create the initial UML draft, creating classes (with methods and parameters), linking them, adding multiplicities, etc.
+* Created kdocs and skeleton code for many of the classes described in the UML/CRC
+* Implemented the app's ability to discern types of users (currently owner or entrant) using the Android device ID.
+* Connected owner screens (OwnerApp, OwnerHomeScreen, EditCampsiteScreen, EditLotteryScreen, ViewCampsiteScreen) to backend classes (LotteryDB, CampsiteDB, OwnerHandler)
 
 ### David Xia
 
