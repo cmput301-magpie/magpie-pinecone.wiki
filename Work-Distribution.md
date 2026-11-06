@@ -46,7 +46,7 @@
 * Helped with making the initial UML Draft
 * Created KDocs and skeleton code for some of the classes described in the UML/CRC
 * Created all the Owner Screens and the majority of the Entrant Screens
-* Implemented functionality for Owner ViewReservationsScreen
+* Implemented listing active reservations functionality for Owner ViewReservationsScreen and EntrantViewReservationScreen
 * Implemented Reservation Class and ReservationDB Class
 
 ### Albert Zhang
