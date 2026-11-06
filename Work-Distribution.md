@@ -56,9 +56,12 @@
 
 ### David Xia
 
-*
-*
-*
+* Helped create the initial UML draft
+* Created kdocs and skeleton code for many of the classes described in the UML/CRC
+* Created welcome screen and sign up screen
+* Polished entrant home screen and implemented functionality for it (i.e. navigating to reservations screen, reserving a campsite after winning the lottery)
+* Created User class
+* Refactored and connected UserDB to EntrantHomeScreen, EditProfileScreen, and ProfileScreen
 
 ### Rakshit Singh
 
