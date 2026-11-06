@@ -38,3 +38,42 @@
 * Contributed to UI mockup screens
 * Created most of the CRC Cards
 * Created Wiki
+
+# Part 3
+
+### Jeffrey Chen
+
+*
+*
+*
+
+### Albert Zhang
+
+*
+*
+*
+
+### David Xia
+
+*
+*
+*
+
+### Rakshit Singh
+
+*
+*
+*
+
+### Jotsaroop Singh
+
+*
+*
+*
+
+### Raphael Ho
+
+*
+*
+*
+
