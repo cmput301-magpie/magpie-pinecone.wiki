@@ -74,7 +74,8 @@
 
 ### Raphael Ho
 
-*
-*
-*
+* Helped create the initial UML draft, creating classes (with methods and parameters), linking them, adding multiplicities, etc.
+* Helped with kdocs and skeleton code for the classes described in the UML/CRC
+* Implemented the backend lottery functions
+* Connected campsite details join lottery to backend to actually work
 
