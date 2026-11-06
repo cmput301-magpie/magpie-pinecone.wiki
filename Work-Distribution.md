@@ -67,9 +67,9 @@
 
 ### Rakshit Singh
 
-*Helped create the initial UML draft,kdocs, creating classes, linking them, adding multiplicities, etc.
-*Created the User database (UserDB) functions for adding, reading, updating and deleting users, reading several users at once, and saving rule acceptance
-*Implemented 8 user stories and wrote the backlog issues for the admin user stories
+* Helped create the initial UML draft,kdocs, creating classes, linking them, adding multiplicities, etc.
+* Created the User database (UserDB) functions for adding, reading, updating and deleting users, reading several users at once, and saving rule
+* Implemented 8 user stories and wrote the backlog issues for the admin user stories
 * Built the entrant screens for the reserve flow: rules and available dates, reservation result screen, and the cancel dialog
 * Added the automatic lottery draw, which picks winners once the registration period ends
 
