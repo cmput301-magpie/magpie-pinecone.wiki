@@ -7,24 +7,17 @@
 |Keeps the name of user||
 |Keeps the email of user||
 |Keeps the phone number of user||
-|Keeps the user settings of user||
-|Keeps the device identification of user||
 |Keeps the account type of user (Entrant, Owner, Admin)||
+|Tracks if user accepted app rules||
+|Keeps the image data of user||
 
 ## Entrant
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Is a subclass of User|User|
 |Keeps the active reservation list|Reservation|
-|Keeps the past reservation list|Reservation|
+|Keeps the past reservation list||
 |Keeps the boolean for notification opt out setting||
-|Keeps the profile|Profile|
-
-## Profile
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Keeps the Entrant which the profile belongs to|Entrant|
-|Keeps the profile Image|Image|
 
 ## Owner
 |**Responsibilities**|**Collaborators**|
@@ -33,103 +26,103 @@
 |Keeps the campsite list|Campsite|
 |Keeps the lottery list|Lottery|
 |Keeps the active reservation list|Reservation|
-|Keeps the past reservation list|Reservation|
-|Keeps the cancelled reservation list|Reservation|
-|Keeps the notifications sent list|Notification|
+|Keeps the cancelled reservation list|Notification|
+|Keeps the past reservation list||
+|Keeps the notifications sent list||
 
 ## Admin
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Is a subclass of User|User|
-|Keeps a fake owner profile|Owner|
-|Keeps a fake entrant profile|Entrant|
 
 # Campsites
 
 ## Campsite
 |**Responsibilities**|**Collaborators**|
 |---|---|
-|Keeps the campsite ID||
-|Keeps the campsite name||
-|Keeps the campsite location||
+|Keeps the campsite ID|CampsiteDB|
+|Keeps the campsite name|Image|
+|Keeps the campsite location|Owner|
 |Keeps the campsite maximum occupancy||
 |Keeps the campsite price||
-|Keeps the campsite rating|CampsiteDB|
-|Keeps the optional campsite promotional image|Image|
+|Keeps the campsite rating||
+|Keeps the optional campsite promotional images||
 |Keeps the campsite rules and cancellation policy||
 |Keeps the campsite available dates||
 |Keeps the campsite currently booked dates||
-|Keeps the campsite owner|Owner|
-|Keeps the QR code|QRCode|
+|Keeps the campsite owner id||
 |Keeps the campsite description||
-|Keeps the campsite amenities||
 |Keeps the campsite map location||
 |Keeps the campsite tags||
+|Keeps the campsite sum of rating scores||
+|Keeps the campsite count of ratings||
+|Adds an interval of days past the present as available days||
 
 ## Lottery
 |**Responsibilities**|**Collaborators**|
 |---|---|
-|Keeps the list of campsites in this lottery|Campsite|
-|Keeps the waitlist of entrants|Entrant|
-|Keeps the lottery active time period||
+|Keeps the lottery ID|Campsite|
+|Keeps the ID of the owner|LotteryWinner|
+|Keeps the list of campsites in the lottery|Entrant|
+|Keeps the lottery active time period|Owner|
 |Keeps the lottery registration period||
 |Keeps the lottery booking period||
-|Keeps the number of winners|Owner|
-|Keeps the list of lottery winners|LotteryWinner|
-|Tracks the calendar date to choose lottery winners upon registration period expiry|LotteryWinner|
-|Keeps the optional waitlist capacity assigned by Owner|Owner|
+|Keeps the number of winners||
+|Keeps the waitlist of entrants||
+|Keeps the list of lottery winners||
+|Tracks the calendar date to choose lottery winners upon registration period expiry||
+|Keeps the optional waitlist capacity assigned by Owner||
 
 ## LotteryWinner
 |**Responsibilities**|**Collaborators**|
 |---|---|
-|Keeps the entrant which won the lottery|Entrant|
-|Keeps the lottery that this entrant won|Lottery|
+|Keeps the lottery winner id|Entrant|
+|Keeps the entrant which won the lottery|Lottery|
+|Keeps the lottery that the entrant won|Campsite|
+|Keeps the list of campsites included in the lottery||
 |Keeps the status of whether this winner has accepted, declined, or is deciding||
-|Keeps the Campsite object of the chosen campsite|Campsite|
 
 ## Reservation
 |**Responsibilities**|**Collaborators**|
 |---|---|
-|Keeps the entrant which reserved the campsite|Entrant|
-|Keeps the owner of the reserved campsite|Owner|
-|Keeps the reserved campsite|Campsite|
+|Keeps the reservation ID|Entrant|
+|Keeps the ID of the entrant which reserved the campsite|Owner|
+|Keeps the ID of the owner of the reserved campsite|Campsite|
+|Keeps the reserved campsite id||
 |Keeps the reservation start and end date||
 |Keeps the number of guests||
 |Keeps the accepted terms and conditions||
-|Keeps the Reservation information as a CSV||
-|Keeps the Reservation cancellation information as a CSV||
-|Update campsite available dates|Campsite|
-|Update campsite booked dates|Campsite|
+|Returns the Reservation information in the form of CSV-formatted list||
+|Returns the Reservation cancellation information in the form of CSV-formatted list||
 
 ## Notification
 |**Responsibilities**|**Collaborators**|
 |---|---|
+|Keeps the shared ID of all notifications that came from one send action|Entrant|
+|Keeps the ID of the sender (Owner)|Owner|
+|Keeps the ID of the lottery|Lottery|
+|Keeps the ID of the recipient (Entrant)||
+|Keeps the notification title||
 |Keeps the notification message||
-|Keeps the entrant notification was sent to|Entrant|
-|Keeps the owner which sent the notification|Owner|
-
-## QRCode
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Keeps QR Code image||
-|Keeps link to a Campsite|Campsite|
-|Generates QR Code||
+|Keeps the date/time of notification||
 
 ## Message
 |**Responsibilities**|**Collaborators**|
 |---|---|
-|Keeps the message ID||
+|Keeps the message ID|Reservation|
+|Keeps the reservation ID|User|
+|Keeps the campsite ID||
+|Keeps the ID of the message sender||
+|Keeps the name of the message sender||
+|Keeps the ID of the message recipient||
 |Keeps the message content||
-|Keeps the owner which sent the message|Owner|
-|Keeps the entrant which received the message|Entrant|
-|Keeps the reservation associated with the message|Reservation|
 |Keeps the date and time the message was sent||
 
 ## MessageLog
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Keeps the list of sent Message objects|Message|
-|Displays the message log to the admin|MessageDB|
+|Gets the list of messages kept in the database|MessageDB|
 
 ## Image
 |**Responsibilities**|**Collaborators**|
