@@ -124,10 +124,19 @@
 |Keeps the list of sent Message objects|Message|
 |Gets the list of messages kept in the database|MessageDB|
 
-## Image
+## ImageData
 |**Responsibilities**|**Collaborators**|
 |---|---|
-|Keeps the image to be displayed||
+|Keeps the URL of the image||
+|Keeps the aspect ratio of the image||
+
+## ImageViewModel
+|**Responsibilities**|**Collaborators**|
+|Is a subclass of ViewModel|ViewModel|
+|Keeps the list of ImageData objects (images)|ImageData|
+|Adds a image to the list of images||
+|Delete the image from the database and the local list of images||
+|Uploads the list of images to the database||
 
 # Handlers
 
@@ -135,27 +144,24 @@
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Join a Lottery waitlist|Lottery|
-|Leave a Lottery waitlist|Lottery|
-|View policy and guidelines||
-|Give campsite rating|Campsite|
+|Leave a Lottery waitlist|Campsite|
+|View policy and guidelines|Reservation|
+|Post a campsite review|CampsiteDB|
 |Update Profile|UserDB|
-|Delete Profile|UserDB|
-|Cancel a Reservation|Reservation|
-|Search Campsites|CampsiteDB|
-|Filter Campsites|CampsiteDB|
-|Upload Profile Image|Profile|
-||Image|
-|Scan QR code|QRCode|
+|Delete Profile|QRCode|
+|Submit a Reservation|Image|
+|Cancel a Reservation||
+|Search Campsites||
+|Upload profile image||
+|Scan QR code||
 
 ## OwnerHandler
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Register Campsite|Campsite|
-||CampsiteDB|
-|Update Campsite details|Campsite|
+|Update Campsite details|LotteryDB|
 |Create a Lottery|Lottery|
-||LotteryDB|
-|Update a Lottery|Lottery|
+|Update a Lottery|CampsiteDB|
 |Reject a Reservation|Reservation|
 |Send a notification|NotificationHandler|
 |Send a message|MessageDB|
@@ -168,23 +174,12 @@
 |Remove registered Campsites|CampsiteDB|
 |Remove Profiles|UserDB|
 |Remove Images|ImageDB|
-|Browse Campsites|CampsiteDB|
-|Browse Profiles|UserDB|
-|Browse uploaded Images|ImageDB|
-|Remove Owner|UserDB|
-|View all Notifications|NotificationDB|
-|Switch to Owner view|Admin|
-|Switch to Entrant view|Entrant|
-|View all Messages|MessageLog|
-
-## DisplayCampsite
-|**Responsibilities**|**Collaborators**|
-|---|---|
-|Keeps the Campsite object to display|Campsite|
-|Display Campsite details|Campsite|
-|Display Campsite summary|Campsite|
-|Display Campsite currently booked dates|Campsite|
-|Display Campsite available dates|Campsite|
+|Browse Campsites|NotificationDB|
+|Browse Profiles|MessageLog|
+|Browse uploaded Images||
+|Remove Owner||
+|View all Notifications||
+|View all Messages||
 
 ## LotteryWinnerHandler
 |**Responsibilities**|**Collaborators**|
@@ -213,9 +208,15 @@
 |---|---|
 |Keeps the local list of User objects in the app|User|
 |Stores User object in the Firebase database|User|
+|Adds User object in the Firebase database||
 |Deletes User object in the Firebase database||
 |Updates User object in the Firebase database||
+|Set User rules accepted in the database||
+|Set User notification opt-out setting in the database||
+|Check if User toggled notification opt-out setting in the database||
 |Reads User object details in the Firebase database||
+|Reads Entrant object details in the Firebase database||
+|Reads several User objects in the Firebase database||
 
 ## CampsiteDB
 |**Responsibilities**|**Collaborators**|
@@ -224,41 +225,45 @@
 |Stores Campsite object in the Firebase database||
 |Deletes Campsite object in the Firebase database||
 |Updates Campsite object in the Firebase database||
-|Reads Campsite object in the Firebase database||
+|Updates booked dates of the Campsite upon reservation||
+|Reads Campsite object(s) in the Firebase database, with optional filters||
 
 ## LotteryDB
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Keeps the local list of Lottery objects in the app|Lottery|
-|Stores Lottery object in the Firebase database|Lottery|
+|Stores Lottery object in the Firebase database|LotteryWinner|
 |Deletes Lottery object in the Firebase database||
+|Draw LotteryWinner(s) for lotteries with ended registration periods||
+|Remove LotteryWinner from lotteries with ended registration periods||
 |Updates Lottery object in the Firebase database||
-|Reads Lottery object details in the Firebase database||
+|Reads Lottery object(s) data from the Firebase database, with optional filters (i.e. waitlist count, owner, etc.)||
 |Stores Entrant object in the list of waitlist Entrants in the Firebase database|Entrant|
-|Deletes Entrant object from the list of waitlist Entrants in the Firebase database||
+|Add Entrant object to the waitlist of Entrants in the lottery locally and in Firebase database||
+|Deletes Entrant object from the waitlist of Entrants in the Firebase database||
 
 ## ReservationDB
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Keeps the local list of Reservation objects in the app|Reservation|
-|Stores Reservation object in the Firebase database|Reservation|
-|Deletes Reservation object in the Firebase database||
-|Updates Reservation object in the Firebase database||
-|Reads Reservation object details in the Firebase database||
+|Stores Reservation object in the Firebase database|Owner|
+|Deletes Reservation object in the Firebase database|Entrant|
+|Updates Reservation object in the Firebase database|Campsite|
+|Reads Reservation object(s) in the Firebase database, with optional filters(i.e. by Owner, Entrant, Campsite, etc.)||
 
 ## NotificationDB
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Keeps the local list of Notification objects in the app|Notification|
-|Stores Notification object in the Firebase database|Notification|
-|Reads Notification object details in the Firebase database||
+|Stores Notification object in the Firebase database|Owner|
+|Reads Notification object details in the Firebase database|Entrant|
 |Display all Notification objects for Admin||
 
 ## MessageDB
 |**Responsibilities**|**Collaborators**|
 |---|---|
 |Keeps the local list of Message objects in the app|Message|
-|Stores Message object in the Firebase database|Message|
+|Stores Message object in the Firebase database||
 |Deletes Message object in the Firebase database||
 |Updates Message object in the Firebase database||
 |Reads Message object details in the Firebase database||
