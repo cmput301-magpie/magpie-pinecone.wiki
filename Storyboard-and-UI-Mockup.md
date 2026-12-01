@@ -2,7 +2,7 @@
 
 # UI Mockup
 
-<img width="10838" height="9670" alt="UI mockup" src="https://github.com/user-attachments/assets/ae264990-88da-4af8-8163-13c73875cf43" />
+<img width="1080" height="1080" alt="UI mockup" src="https://github.com/user-attachments/assets/ae264990-88da-4af8-8163-13c73875cf43" />
 
 
 # Storyboard
