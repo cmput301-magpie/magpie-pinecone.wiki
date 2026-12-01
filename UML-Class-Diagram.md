@@ -4,6 +4,6 @@ Draw.io Link :
 `https://drive.google.com/file/d/14VFgKuST9jFAMxO9zJ15eKlw-XsUAK9V/view?usp=sharing`
 
 
-#Please access UML PNG picture in new tab. 
+Please access UML PNG picture in new tab. 
 
-<img width="2982" height="2432" alt="CMPUT 301 Project FINAL UML drawio" src="https://github.com/user-attachments/assets/1fce2812-45fc-4b3d-b4b2-b1a4c414179e" />
+<img width="8946" height="7296" alt="CMPUT 301 Project UML FINAL drawio" src="https://github.com/user-attachments/assets/6eaf2a4a-2faf-44a5-ac1a-6315a4f7efe9" />
