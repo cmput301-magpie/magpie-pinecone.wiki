@@ -2,7 +2,8 @@
 
 # UI Mockup
 
-<img width="7732" alt="CMPUT301 ProjectUI Mockup" src="https://github.com/user-attachments/assets/9617a0a3-781e-42f8-ae25-8f78b493792f" />
+<img width="10838" height="9670" alt="UI mockup" src="https://github.com/user-attachments/assets/ae264990-88da-4af8-8163-13c73875cf43" />
+
 
 # Storyboard
 
@@ -12,7 +13,8 @@
 
 ## Owner Actions
 
-<img width="1080" height="1080" alt="Owner Actions" src="https://github.com/user-attachments/assets/dd110380-b25c-4345-9d3a-a64ae949cc76" />
+
+<img width="1080" height="1080" alt="Owner Actions" src="https://github.com/user-attachments/assets/76ecf686-9591-45fa-be16-ba8927b95ef4" />
 
 
 ## Entrant Actions
