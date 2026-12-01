@@ -1,7 +1,6 @@
 # UI Mockup
 
-<img width="8129" alt="CMPUT301 ProjectUI Mockup(1)" src="https://github.com/user-attachments/assets/f2aec484-71e8-4380-b233-9403a226af4c" />
-
+<img width="8129" alt="CMPUT301 ProjectUI Mockup" src="https://github.com/user-attachments/assets/cd775254-98d6-478b-afa8-01badbbcaa91" />
 
 # Storyboard
 
