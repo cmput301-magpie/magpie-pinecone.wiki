@@ -87,3 +87,15 @@
 * Implemented the backend lottery functions
 * Connected campsite details join lottery to backend to actually work
 
+# Part 4
+
+### Jeffrey Chen
+
+* Created browseProfile, removeProfile, browseCampsites and removeCampsites in AdminHandler
+* Created Message Class, Notification Class, and MessageLog Class
+* Implemented functionality to convert Reservation Class details into CSV format
+* Implemented functionality to download CSV for a reserved/cancelled Reservation
+* Created ProfileBrowseScreen for Admin
+* Implemented functionality for Admin to delete campsites in CampsiteBrowseScreen
+* Implemented functionality for Admin to browse and delete profiles in ProfileBrowseScreen
+* Refined and expanded KDocs and introductory comments for all classes and Admin/Owner/Entrant/Pinecone App composables following Part 3 Feedback
