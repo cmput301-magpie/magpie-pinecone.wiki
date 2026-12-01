@@ -1,22 +1,22 @@
-
-
 # UI Mockup
 
-<img width="1080" height="1080" alt="UI mockup" src="https://github.com/user-attachments/assets/ae264990-88da-4af8-8163-13c73875cf43" />
+<img width="8129" alt="CMPUT301 ProjectUI Mockup(1)" src="https://github.com/user-attachments/assets/f2aec484-71e8-4380-b233-9403a226af4c" />
 
 
 # Storyboard
 
 ## Admin Actions
 
-<img width="1080" height="1080" alt="Admin Actions" src="https://github.com/user-attachments/assets/f1f0a61b-ef0b-4fea-98e8-03a921b2bf91" />
+<img width="6564" alt="Admin Actions" src="https://github.com/user-attachments/assets/cc7b027a-d451-4033-92fd-4db29c24ea99" />
 
 ## Owner Actions
 
 
-<img width="1080" height="1080" alt="Owner Actions" src="https://github.com/user-attachments/assets/76ecf686-9591-45fa-be16-ba8927b95ef4" />
+<img width="6564" alt="Owner Actions" src="https://github.com/user-attachments/assets/11348ecc-d28e-4c19-adce-7a15b7de9782" />
 
 
 ## Entrant Actions
 
-<img width="1080" height="1080" alt="Entrant Actions" src="https://github.com/user-attachments/assets/fd643a80-6cd6-4b43-9514-6e25f307522c" />
+<img width="6564" alt="Entrant Actions" src="https://github.com/user-attachments/assets/82354d37-9b39-4646-9cf7-75efcca84d08" />
+
+
