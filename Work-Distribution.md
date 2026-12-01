@@ -111,3 +111,15 @@
 * Implemented image deletion for admins
 * Updated Figma to reflect the new UI
 * Worked on updating UML to align with changes to our classes
+
+### Raphael Ho
+
+* Fixed lotteries not properly displaying on home screen
+* Updated setting dates for lottery
+* Fixed reservations having no available dates
+* Fixed owners being able to edit another owner's campsite
+* Added list of all campsites
+* Implemented having multiple owners in one lottery
+* Implemented notifications being sent when another owner is involved in lottery
+* Updated part of the Figma to reflect the new UI
+* Worked on updating UML to align with changes to our classes
