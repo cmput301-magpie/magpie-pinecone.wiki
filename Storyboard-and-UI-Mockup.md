@@ -12,7 +12,7 @@
 
 ## Owner Actions
 
-<img width="1080" height="1080" alt="Owner Actions" src="https://github.com/user-attachments/assets/408c0a6a-651f-46fa-a3d7-ed93a85bcdce" />
+<img width="1080" height="1080" alt="Owner Actions" src="https://github.com/user-attachments/assets/dd110380-b25c-4345-9d3a-a64ae949cc76" />
 
 
 ## Entrant Actions
