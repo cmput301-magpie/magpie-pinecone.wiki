@@ -99,3 +99,15 @@
 * Implemented functionality for Admin to delete campsites in CampsiteBrowseScreen
 * Implemented functionality for Admin to browse and delete profiles in ProfileBrowseScreen
 * Refined and expanded KDocs and introductory comments for all classes and Admin/Owner/Entrant/Pinecone App composables following Part 3 Feedback
+
+### David Xia
+
+* Implemented profile pictures
+* Implemented campsite images
+* Implemented image upload/deletion to firebase in FirebaseImageHandling.kt
+* Implemented QR code scanning and generation
+* Fixed a race condition with lottery winners using firebase transactions
+* Implemented browsing images from profile pictures and campsites for admins
+* Implemented image deletion for admins
+* Updated Figma to reflect the new UI
+* Worked on updating UML to align with changes to our classes
