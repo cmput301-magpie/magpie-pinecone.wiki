@@ -123,3 +123,27 @@
 * Implemented notifications being sent when another owner is involved in lottery
 * Updated part of the Figma to reflect the new UI
 * Worked on updating UML to align with changes to our classes
+
+### Rakshit Singh 
+
+* Added the Figma theme colours, dark mode, typography and shared UI components
+* Added the 4-tab nav bar, Settings screen and Coming Soon placeholders
+* Restyled the entrant screens to match Figma (details, reserve, result, reservations and search)
+* Restyled the owner screens to match Figma (owner home, edit campsite, dates booked, edit lottery, waiting list, view reservations and view campsite)
+* Wrote unit tests for the User, Entrant, Campsite, Reservation and Lottery classes
+* Wrote UI tests for the entrant screens and all owner screens
+* Added unit tests for registration/booking windows, shared lotteries, the winner draw, result messages, invites and images
+* Added past and cancelled reservation tabs for owners and let owners reject a reservation
+* Added past reservations for entrants and fixed reservation queries that failed without a Firestore index
+* Let admins remove campsite ratings and reviews
+* Let entrants message the campsite owner about a reservation, and let owners message entrants reserving their campsite
+* Let admins act as an owner and/or an entrant from their admin profile
+* Let admins review logs of all owner-to-entrant messages and all notifications
+* Sent win/lose notifications to entrants after a lottery draw
+* Fixed entrant issues: the registration window, declining a win, the campsite picker, shared lottery lookup, the booking window, releasing dates on cancel, and the reservation CSV
+* Fixed owner issues: releasing dates on reject, campsite form checks, safe lottery edits, showing booking dates, and hiding partner campsites until accepted
+* Fixed admin issues: confirming before deleting, cleaning up after removing campsites/profiles/owners, and admin notifications
+* Fixed ReviewDB saving reviews with missing IDs, and fixed card colours in dark mode
+* Removed unused code, including the MessageLog placeholder class
+* Added Google Maps (WOW): an owner location picker, campsite map, map view and reservation map, plus distance tests and README setup
+* Added Appearance settings: system default, light, dark, 3 colour-blind themes and a custom theme
